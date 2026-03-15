@@ -1,0 +1,144 @@
+.header{ display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.header-right{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+body{
+
+    background-image: 
+    radial-gradient( circle,  rgba(0,0,0,0.5) 40%, rgba(0,0,0,0.9) 100%),
+    url("jetflixhead1.png");
+  background-size: cover;
+  background-position: center;
+  color: white;
+
+  
+}
+
+#netflixlogo{
+  
+  display: flex;
+  justify-content: center;
+  
+
+}
+.dropdown {
+  position: relative; 
+  font-family: 'Arial Narrow Bold', sans-serif;
+border: 3px solid grey;
+border-radius: 10px;
+text-align: center;
+padding: 10px;
+  width: 80px;
+  
+}
+
+.dropdown-content{
+  color: white;
+  top: 100%;
+  left: 0px;
+  position: absolute;
+  display: none;
+  border: 3px solid grey;
+  border-radius: 10px;
+  margin-bottom: 100px;
+  padding: 10px;
+  width: 80px;
+
+
+
+}
+
+.dropdown:hover .dropdown-content{
+  display: block;
+}
+
+#signin{
+  top: 20px;
+  right: 20px;
+  display: block;
+  background-color: rgb(192, 36, 36);
+  color: aliceblue;
+  border-radius:5px;
+  padding: 8px 16px;
+  text-align: center;
+  font-size: 15px ;
+  font-weight: 500;
+  cursor: pointer;
+  
+  border:none ;
+
+}
+
+#signin:hover{
+  background-color: hsl(0, 55%, 39%);
+}
+
+h1{ 
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  font-size:70px; 
+  margin: 50px 0 20px 0 ;
+  padding: 0px;
+  
+}
+
+#p1{ 
+  font-family: sans-serif;
+  font-size: 20px;
+   font-weight: 800px;
+   text-align: center;
+   margin: 0%;
+}
+#p2{
+  font-family: sans-serif;
+  font-size: 17px;
+   font-weight: 800px;
+   text-align: center;
+   margin: 0%;
+   padding-top: 50px;
+}
+
+.label input {
+  background: transparent;
+  color: white;
+  border: 1px solid white; 
+  color: white;
+  padding:18px 12px;
+  width:100%;
+  max-width: 350px;
+  border-radius: 5px;
+  font-size: 16px;
+  height: auto;
+  
+}
+
+.label{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+
+  
+}
+
+.button1{
+  border: none;
+  border-radius: 5px;
+  background-color: red;
+  font-size: 20px;
+  color: white;
+  text-align: center;
+  padding: 12px 20px;
+  font-family: sans-serif;
+  cursor: pointer;
+  
+}
